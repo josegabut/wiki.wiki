@@ -2,9 +2,9 @@ Coffee Shop " Ngopi Bre " akan menjadi tempat nongkrong yang nyaman dan profesio
 
 **Profil Bisnis:**
 
-- Nama Bisnis: Ngopi Bre
-- Jenis Bisnis: Coffee Shop / Warung Kopi
-- Lokasi: Jalan Soka Denpasar Timur
+- Nama Bisnis: Ngopi Bre.
+- Jenis Bisnis: Coffee Shop / Warung Kopi.
+- Lokasi: Jalan Soka Denpasar Timur.
 
 **Analisis Pasar:**
 
