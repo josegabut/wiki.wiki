@@ -13,7 +13,7 @@ Coffee Shop " Ngopi Bre " akan menjadi tempat nongkrong yang nyaman dan profesio
 **Strategi Pemasaran:**
 
 - Branding: Fokus pada identitas budaya kopi Indonesia dengan sentuhan profesionalisme yang menciptakan rasa kopi yang berbeda dan unik.
-- Media Sosial: Aktif di platform-platform media sosial seperti instagram, facebook, dan twitter untuk mempromosikan produk.
+- Media Sosial: Aktif di platform-platform media sosial seperti instagram, tiktok, youtube, facebook, dan twitter untuk mempromosikan produk.
 
 **Rencana Operasional:**
 
