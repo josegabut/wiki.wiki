@@ -1,1 +1,1 @@
-Welcome to the brainwash wiki!
+Welcome to the wiki!
