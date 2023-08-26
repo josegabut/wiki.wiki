@@ -1,0 +1,7 @@
+Who is Mr. Brad? Mr. Brad is a specialist proficient in brainwashing his targets. In this context, I will delve into Mr. Brad's mindset. He identifies targets among individuals with below-average IQs, those leading sheltered lives, individuals experiencing depression or stress, and those with psychological and mental disorders. How does Mr. Brad execute his brainwashing techniques on prospective targets?
+
+Mr. Brad consistently makes promises using sweet words that are unrealistic and implausible, while also offering nonsensical motivational narratives to make the targets believe. How does he manage to instill belief in his targets? As I mentioned earlier, Mr. Brad's prospective targets are individuals with below-average IQs, limited external life experiences, those experiencing depression or stress, and those grappling with psychological and mental ailments. Consequently, it's imperative to exercise caution around this individual. His adeptness at brainwashing is a result of his shameless disposition.
+
+Upon being caught in a lie regarding his proclamations, Mr. Brad often resorts to unfounded statements or irrational justifications as a defense. However, as previously explained, his targets remain susceptible to his influence. This serves as a simulation of how Mr. Brad identifies his targets:
+
+![josebrain](https://github.com/josegabut/brainwash/assets/143258370/998c8789-ae40-464e-873d-4017cfb9db12)
